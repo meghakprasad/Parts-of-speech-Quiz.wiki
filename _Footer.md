@@ -1,0 +1,1 @@
+Currently, We are able to identify the parts of speech of any given sentence.
